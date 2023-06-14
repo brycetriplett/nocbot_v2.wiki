@@ -2,7 +2,7 @@ We have two separate LTE networks, Telrad and Ericsson.
 
 ### /telrad and /ericsson
 
-Every /telrad or /ericsson command gets processed in a similar way.
+Every /telrad or /ericsson command gets processed in a similar way.<br>
 `/telrad [command] [imsi] [option]`
 
 So, to add a new sim card to the Telrad system, you would type:
