@@ -1,6 +1,6 @@
 We have two separate LTE networks, Telrad and Ericsson.
 
-### /telrad and /ericsson commands:
+### /telrad and /ericsson
 
 Every /telrad or /ericsson command gets processed in a similar way.
 /telrad [command] [imsi] [option]
