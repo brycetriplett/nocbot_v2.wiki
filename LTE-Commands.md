@@ -3,13 +3,13 @@ We have two separate LTE networks, Telrad and Ericsson.
 ### /telrad and /ericsson
 
 Every /telrad or /ericsson command gets processed in a similar way.
-/telrad [command] [imsi] [option]
+`/telrad [command] [imsi] [option]`
 
 So, to add a new sim card to the Telrad system, you would type:
-/telrad add 111111111111111
+`/telrad add 111111111111111`
 
 To change a speed profile in the Ericsson system you would type:
-/ericsson speed 111111111111111 25
+`/ericsson speed 111111111111111 25`
 
 You do not need to provide the upload value, this is optional.
 
