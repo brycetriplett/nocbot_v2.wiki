@@ -14,8 +14,14 @@ Which would set the speed profile for IMSI 111111111111111 to 25mbps down in the
 
 This command adds a simcard to one of the HSS systems. The sim card's configuration details need to already be loaded into the sim card database, which is what the command refers to when looking up the OPC and Key information. The sim card is given the 100mbps speed profile by default, which can be changed later with the following `speed` command
 
+#### correct example
+`/ericsson add 111111111111111`
+
 ## speed
 #### /[telrad or ericsson] speed [imsi] [speed]
 
 Changes the speed profile that is associated with the sim card. Currently the available speeds are 100, 50, and 25.
+
+#### correct example
+`/telrad speed 111111111111111 25`
 
