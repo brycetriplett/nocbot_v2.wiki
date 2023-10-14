@@ -30,3 +30,10 @@ Changes the speed profile that is associated with the sim card. Currently the av
 #### correct example
 `/telrad speed 111111111111111 25`
 
+## activate and deactivate
+#### /[telrad or ericsson] [activate or deactivate] [imsi]
+
+Enables or disables the activation for a sim card. This is used almost exclusively by customer service to disable service to a sim card due to non-payment.
+
+#### correct example
+`/ericsson deactivate 111111111111111`
