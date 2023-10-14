@@ -2,7 +2,15 @@
 We have two separate LTE networks, Telrad and Ericsson, that each have their own HSS that manages sim card configurations.
 
 Every /telrad or /ericsson command gets processed in a similar way.<br>
-`/telrad [command] [imsi] [option]`
+`/[telrad or ericsson] [command] [imsi] [option]`
 
-Currently the available speeds are 100, 50, and 25.
+## add
+#### /[telrad or ericsson] add [imsi]
+
+This command adds a simcard to either of the HSS systems. The sim card's configuration details should already be loaded into the sim card database, which is what the command refers to when looking up the OPC and Key information. The sim card is given the 100mbps speed profile by default
+
+## speed
+#### /[telrad or ericsson] speed [imsi] [speed]
+
+Changes the speed profile that is given to the sim card. Currently the available speeds are 100, 50, and 25.
 
