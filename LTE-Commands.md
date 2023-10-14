@@ -37,3 +37,11 @@ Enables or disables the activation for a sim card. This is used almost exclusive
 
 #### correct example
 `/ericsson deactivate 111111111111111`
+
+## delete
+#### /[telrad or ericsson] delete [imsi]
+
+Removes the IMSI from the specified HSS. This clears up IP space and prevents a radio from hopping to the wrong sector, and should be used whenever possible
+
+#### correct example
+`/telrad delete 111111111111111`
