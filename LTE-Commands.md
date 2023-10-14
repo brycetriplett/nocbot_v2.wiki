@@ -22,6 +22,11 @@ This command adds a simcard to one of the HSS systems. The sim card's configurat
 
 Changes the speed profile that is associated with the sim card. Currently the available speeds are 100, 50, and 25.
 
+#### available speeds
+* 100
+* 50
+* 25
+
 #### correct example
 `/telrad speed 111111111111111 25`
 
