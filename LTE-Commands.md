@@ -4,7 +4,7 @@ We have two separate LTE networks, Telrad and Ericsson, that each have their own
 Every /telrad or /ericsson command gets processed in a similar way.<br>
 `/[telrad or ericsson] [command] [imsi] [option]`
 
-For example, a correct command would look like this:
+For example, a correct command would look like this:<br>
 `/telrad add 111111111111111`
 
 Which would add a new sim card to the Telrad HSS.
