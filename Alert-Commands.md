@@ -4,14 +4,20 @@ These are commands that control the pushover message alert system, which sends a
 
 
 ## pause
-### /pushover pause [time in minutes]
+#### /pushover pause [time in minutes]
 
 Pause the alerting system for x number of minutes. Default if no time specified is for 60 minutes.
 
 
 ## resume
+#### /pushover resume
+
+Removes a pause put in place with the `/pushover pause` command
 
 ## status
+#### /pushover status
+
+displays if there is a pause currently in place, and how much time until it times out
 
 
 
