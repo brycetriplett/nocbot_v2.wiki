@@ -1,7 +1,7 @@
 # /telrad and /ericsson
 We have two separate LTE networks, Telrad and Ericsson, that each have their own HSS that manages sim card configurations.
 
-Every /telrad or /ericsson command is written out and processed the same way.<br>
+Every /telrad and /ericsson command is written out and processed the same way.<br>
 `/[telrad or ericsson] [command] [imsi] [option]`
 
 For example, a correct command would look like this:<br>
